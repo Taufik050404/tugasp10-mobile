@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1028125003712",
+    "project_id": "mobile9-b5016",
+    "storage_bucket": "mobile9-b5016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028125003712:android:da108768b2e153901ac225",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7f72AJgq3AtE1vCIqaCX_zNs_RZrPWHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028125003712:android:35bb434be3a1860d1ac225",
+        "android_client_info": {
+          "package_name": "com.example.prak9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7f72AJgq3AtE1vCIqaCX_zNs_RZrPWHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028125003712:android:0c8d6a00272dd4371ac225",
+        "android_client_info": {
+          "package_name": "com.example.praktikum9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7f72AJgq3AtE1vCIqaCX_zNs_RZrPWHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
